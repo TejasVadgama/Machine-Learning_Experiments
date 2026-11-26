@@ -1,0 +1,24 @@
+# Data handling and numerical computing
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine Learning and scientific computing
+scikit-learn
+scipy
+
+# Image processing
+opencv-python
+
+# Deep Learning (CNN experiment; includes the Keras API)
+tensorflow
+
+# Optional tree graph export/visualization, if used by the Random Forest code
+pydot
+
+# Notebook support (useful if any experiment is maintained as .ipynb)
+jupyter
+ipykernel
